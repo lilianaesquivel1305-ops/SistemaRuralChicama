@@ -1,0 +1,36 @@
+PACIENTES
+PAC-01|Ana Ríos Demo|1989-02-12|900000101|2026-11-01
+ATENCION|2026-11-05|Ficticio: control|Orientación general|Sin cambios
+PAC-02|Bruno Salas Demo|1994-08-24|900000102|2026-11-01
+ATENCION|2026-11-06|Ficticio: consulta|Indicaciones generales|Control breve
+PAC-03|Carla Vega Demo|1980-03-17|900000103|2026-11-01
+ATENCION|2026-11-07|Ficticio: seguimiento|Revisión general|Evolución estable
+PAC-04|Diego León Demo|1999-11-05|900000104|2026-11-01
+ATENCION|2026-11-08|Ficticio: control|Orientación general|Nueva revisión
+PAC-05|Elena Cruz Demo|1986-06-30|900000105|2026-11-01
+ATENCION|2026-11-09|Ficticio: consulta|Cuidados generales|Sin observaciones
+PAC-06|Fabio Luna Demo|1991-12-03|900000106|2026-11-01
+ATENCION|2026-11-10|Ficticio: seguimiento|Revisión general|Control breve
+PAC-07|Gloria Paz Demo|1978-09-13|900000107|2026-11-01
+ATENCION|2026-11-11|Ficticio: control|Orientación general|Evolución estable
+PAC-08|Hugo Solís Demo|2000-01-21|900000108|2026-11-01
+ATENCION|2026-11-12|Ficticio: consulta|Indicaciones generales|Nueva revisión
+PAC-09|Inés Mora Demo|1983-04-16|900000109|2026-11-01
+ATENCION|2026-11-13|Ficticio: seguimiento|Cuidados generales|Sin cambios
+PAC-10|Javier Pino Demo|1996-07-28|900000110|2026-11-01
+ATENCION|2026-11-14|Ficticio: control|Revisión general|Control breve
+PAC-11|Karla Roca Demo|1990-10-11|900000111|2026-11-01
+ATENCION|2026-11-15|Ficticio: consulta|Orientación general|Sin observaciones
+PAC-12|Luis Prado Demo|1988-05-02|900000112|2026-11-01
+ATENCION|2026-11-16|Ficticio: seguimiento|Indicaciones generales|Evolución estable
+PAC-13|Marta Rey Demo|1993-03-08|900000113|2026-11-01
+ATENCION|2026-11-17|Ficticio: control|Cuidados generales|Nueva revisión
+PAC-14|Nicolás Gil Demo|1982-08-29|900000114|2026-11-01
+ATENCION|2026-11-18|Ficticio: consulta|Revisión general|Control breve
+PAC-15|Olga Ríos Demo|1998-12-14|900000115|2026-11-01
+ATENCION|2026-11-19|Ficticio: seguimiento|Orientación general|Sin cambios
+PAC-16|Pablo Vera Demo|1979-07-07|900000116|2026-11-01
+PAC-17|Queralt Díaz Demo|1985-09-19|900000117|2026-11-01
+PAC-18|Raúl Cano Demo|1992-02-23|900000118|2026-11-01
+PAC-19|Sara Nieto Demo|1987-06-04|900000119|2026-11-01
+PAC-20|Tomás Rivas Demo|2001-11-01|900000120|2026-11-01
