@@ -1,6 +1,7 @@
 PACIENTES
 PAC-01|Ana Ríos Demo|1989-02-12|900000101|2026-11-01
 ATENCION|2026-11-05|Ficticio: control|Orientación general|Sin cambios
+ATENCION|2026-11-09|migraña|1 paracetamol de 1g por 3 dias|
 PAC-02|Bruno Salas Demo|1994-08-24|900000102|2026-11-01
 ATENCION|2026-11-06|Ficticio: consulta|Indicaciones generales|Control breve
 PAC-03|Carla Vega Demo|1980-03-17|900000103|2026-11-01
@@ -34,3 +35,5 @@ PAC-17|Queralt Díaz Demo|1985-09-19|900000117|2026-11-01
 PAC-18|Raúl Cano Demo|1992-02-23|900000118|2026-11-01
 PAC-19|Sara Nieto Demo|1987-06-04|900000119|2026-11-01
 PAC-20|Tomás Rivas Demo|2001-11-01|900000120|2026-11-01
+PAC-21|Rodolfo Castillo|1993-12-05|965234981|2026-12-03
+PAC-22|Ana Paredes|2002-11-12|956939955|2026-12-03
