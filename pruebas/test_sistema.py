@@ -43,7 +43,11 @@ class PruebasSistema(unittest.TestCase):
     def test_rechaza_atencion_de_paciente_inexistente(self):
         with self.assertRaises(ValueError):
             self.servicio.registrar_atencion("PAC-77","2026-01-10","Control","Orientación")
-
+            
+    def test_resumen(self):
+        self.servicio.registrar_paciente("PAC-90","Paciente Demo","1990-01-01","900123456")
+        self.servicio.registrar_atencion("PAC-90","2026-01-10","Control","Orientación")
+        self.assertEqual(self.servicio.resumen(),{"pacientes":1,"atenciones":1})
 
 if __name__=="__main__":
     unittest.main(verbosity=2)
